@@ -1,0 +1,15 @@
+{% extends 'listings/base.html' %}
+
+{% block content %}
+
+<h2>{{ band.name }}</h2>
+
+<ul>
+ <li>Titre : {{ listing.title }}</li>
+</ul>
+<p>{{ band.biography }}</p>
+<a href="{% url 'all-listing' %}">Retour à toutes les annonces</a>
+<a href="{% url 'listing-update' listing.id %}">Modifier</a>
+<a href="{% url 'listing-delete' listing.id %}">Supprimer</a>
+
+{% endblock %}
